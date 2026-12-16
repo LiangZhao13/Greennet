@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+# Large raw SWellEx-96 acoustic files (downloaded from https://swellex96.ucsd.edu/)
+data/swellex96/*.sio.gz
+data/swellex96/*.sio
+data/swellex96/*.npz
+data/swellex96/*.tar
+data/swellex96/*.tar.gz
+data/swellex96/ctds/
+data/swellex96/RangeEventS5/
+data/swellex96/RangeEventS59/
+checkpoints/
