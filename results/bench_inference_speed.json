@@ -1,0 +1,73 @@
+{
+  "grid_shape": [
+    224,
+    50,
+    21
+  ],
+  "freq_hz": 112.0,
+  "threads": 2,
+  "deeponet_fast_max_diff": 2.9802322387695312e-08,
+  "benchmarks": {
+    "FD-NM (dz=0.5m, Cold-Start)": {
+      "mean_ms": 10.889360499913892,
+      "std_ms": 0.42757268496353856,
+      "median_ms": 10.927721499683685,
+      "p95_ms": 11.413798050080004,
+      "repeats": 20
+    },
+    "FD-NM (dz=0.5m, Cached Modes)": {
+      "mean_ms": 2.3249936667828783,
+      "std_ms": 0.14835867206118236,
+      "median_ms": 2.27297350011213,
+      "p95_ms": 2.61789364994911,
+      "repeats": 30
+    },
+    "FD-NM (dz=0.25m, Cold-Start)": {
+      "mean_ms": 18.385522800099352,
+      "std_ms": 0.6333953673783355,
+      "median_ms": 18.324930500057235,
+      "p95_ms": 19.195348850553273,
+      "repeats": 20
+    },
+    "FD-NM (dz=0.25m, Cached Modes)": {
+      "mean_ms": 2.386878700114418,
+      "std_ms": 0.2129453059764897,
+      "median_ms": 2.294456000527134,
+      "p95_ms": 2.743443050394489,
+      "repeats": 30
+    },
+    "Fourier-MLP (Pointwise)": {
+      "mean_ms": 321.0921532499924,
+      "std_ms": 21.405752370910033,
+      "median_ms": 325.1836119998188,
+      "p95_ms": 351.93233059972044,
+      "repeats": 8
+    },
+    "SIREN (Pointwise)": {
+      "mean_ms": 287.4682031251723,
+      "std_ms": 12.97342618978464,
+      "median_ms": 283.00764899995556,
+      "p95_ms": 306.0406271006286,
+      "repeats": 8
+    },
+    "DeepONet (Factorized MatMul)": {
+      "mean_ms": 8.30289230004079,
+      "std_ms": 0.4387277570760783,
+      "median_ms": 8.176093500424031,
+      "p95_ms": 8.997157249768861,
+      "repeats": 30
+    },
+    "HR-GNet (Adiabatic Factorized)": {
+      "mean_ms": 2.759595499992429,
+      "std_ms": 0.13742111498220635,
+      "median_ms": 2.7376394996281306,
+      "p95_ms": 2.9506087998015573,
+      "repeats": 30
+    }
+  },
+  "speedups_vs_hrgnet_median": {
+    "vs_DeepONet_Factorized": 2.9865486312330884,
+    "vs_FDNM_025_ColdStart": 6.693697436257191,
+    "vs_FDNM_025_Cached": 0.838114733820433
+  }
+}

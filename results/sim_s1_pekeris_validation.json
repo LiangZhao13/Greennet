@@ -1,0 +1,125 @@
+{
+  "params": {
+    "H": 200.0,
+    "c1": 1500.0,
+    "c2": 1800.0,
+    "rho1": 1.0,
+    "rho2": 1.8
+  },
+  "frequencies": {
+    "50": {
+      "n_modes_exact": 7,
+      "mode1_k_exact": 0.2089310990344098,
+      "dz_sweep": {
+        "1.0": {
+          "n_modes_fd": 7,
+          "mode1_rel_err": 1.1885866820208121e-05,
+          "median_rel_err": 0.00021851476064114927,
+          "max_rel_err": 0.0008976045664267909,
+          "mode1_phase_err_5km_rad": 0.012416636088613542,
+          "median_phase_err_5km_rad": 0.21963813416306377
+        },
+        "0.5": {
+          "n_modes_fd": 7,
+          "mode1_rel_err": 5.803281110277586e-06,
+          "median_rel_err": 0.00010515386259197008,
+          "max_rel_err": 0.00041451945543155143,
+          "mode1_phase_err_5km_rad": 0.006062429501879629,
+          "median_phase_err_5km_rad": 0.10569445337227368
+        },
+        "0.25": {
+          "n_modes_fd": 7,
+          "mode1_rel_err": 2.8664884005766815e-06,
+          "median_rel_err": 5.1543953353449445e-05,
+          "max_rel_err": 0.00019862682642374032,
+          "mode1_phase_err_5km_rad": 0.002994492859509368,
+          "median_phase_err_5km_rad": 0.051808938255348824
+        },
+        "0.125": {
+          "n_modes_fd": 7,
+          "mode1_rel_err": 1.4244293986578026e-06,
+          "median_rel_err": 2.5512888649953637e-05,
+          "max_rel_err": 9.714757832543433e-05,
+          "mode1_phase_err_5km_rad": 0.0014880379987924908,
+          "median_phase_err_5km_rad": 0.02564404914223717
+        }
+      }
+    },
+    "100": {
+      "n_modes_exact": 15,
+      "mode1_k_exact": 0.41860598402873933,
+      "dz_sweep": {
+        "1.0": {
+          "n_modes_fd": 15,
+          "mode1_rel_err": 3.4616497927576763e-06,
+          "median_rel_err": 0.00028889066799999503,
+          "max_rel_err": 0.0018384924962075565,
+          "mode1_phase_err_5km_rad": 0.0072453365893010435,
+          "median_phase_err_5km_rad": 0.5790488156715012
+        },
+        "0.5": {
+          "n_modes_fd": 15,
+          "mode1_rel_err": 1.6512175598448425e-06,
+          "median_rel_err": 0.000128130292821585,
+          "max_rel_err": 0.0007061954206688727,
+          "mode1_phase_err_5km_rad": 0.0034560477574219206,
+          "median_phase_err_5km_rad": 0.2568227448246363
+        },
+        "0.25": {
+          "n_modes_fd": 15,
+          "mode1_rel_err": 8.054966093887416e-07,
+          "median_rel_err": 5.995079018031148e-05,
+          "max_rel_err": 0.000299626231123347,
+          "mode1_phase_err_5km_rad": 0.001685928504024936,
+          "median_phase_err_5km_rad": 0.12016460861408174
+        },
+        "0.125": {
+          "n_modes_fd": 15,
+          "mode1_rel_err": 3.977000905239063e-07,
+          "median_rel_err": 2.89428210801706e-05,
+          "max_rel_err": 0.0001364220856956379,
+          "mode1_phase_err_5km_rad": 0.0008323981887103926,
+          "median_phase_err_5km_rad": 0.05801262596916157
+        }
+      }
+    },
+    "200": {
+      "n_modes_exact": 29,
+      "mode1_k_exact": 0.8376163247103439,
+      "dz_sweep": {
+        "1.0": {
+          "n_modes_fd": 30,
+          "mode1_rel_err": 9.989201078412524e-07,
+          "median_rel_err": 0.00040626711850286185,
+          "max_rel_err": 0.0042213228672736336,
+          "mode1_phase_err_5km_rad": 0.004183558947046251,
+          "median_phase_err_5km_rad": 1.6354485089337123
+        },
+        "0.5": {
+          "n_modes_fd": 30,
+          "mode1_rel_err": 4.578124939117819e-07,
+          "median_rel_err": 0.00015294906451232193,
+          "max_rel_err": 0.001307822297819273,
+          "mode1_phase_err_5km_rad": 0.001917356092784317,
+          "median_phase_err_5km_rad": 0.6157040727816643
+        },
+        "0.25": {
+          "n_modes_fd": 30,
+          "mode1_rel_err": 2.1824196550539148e-07,
+          "median_rel_err": 6.376920159188056e-05,
+          "max_rel_err": 0.00045006933592169296,
+          "mode1_phase_err_5km_rad": 0.0009140151652209383,
+          "median_phase_err_5km_rad": 0.2567060953484468
+        },
+        "0.125": {
+          "n_modes_fd": 29,
+          "mode1_rel_err": 1.0643496693821936e-07,
+          "median_rel_err": 2.8692536377960415e-05,
+          "max_rel_err": 0.00017378893573715966,
+          "mode1_phase_err_5km_rad": 0.0004457583291372913,
+          "median_phase_err_5km_rad": 0.11550323346321001
+        }
+      }
+    }
+  }
+}
